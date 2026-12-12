@@ -1,0 +1,13 @@
+# 本机临时文件与 Office 锁文件
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+
+# 已归档的 Multisim 安全副本保留在仓库中
+*.ms14 (Security copy)
+*.pdsprj.*.workspace
+
+# Quartus 本地编译缓存
+**/Quartus/**/db/
+**/Quartus/**/incremental_db/
