@@ -12,7 +12,6 @@
 		<Property Name="server.vi.callsEnabled" Type="Bool">true</Property>
 		<Property Name="server.vi.propertiesEnabled" Type="Bool">true</Property>
 		<Property Name="specify.custom.address" Type="Bool">false</Property>
-		<Item Name="未命名 1.vi" Type="VI" URL="未命名 1.vi"/>
 		<Item Name="2PSK 公式节点版.vi" Type="VI" URL="2PSK 公式节点版.vi"/>
 		<Item Name="2ASK 与 2PSK 抗噪声对比.vi" Type="VI" URL="2ASK 与 2PSK 抗噪声对比.vi"/>
 		<Item Name="依赖关系" Type="Dependencies"/>
