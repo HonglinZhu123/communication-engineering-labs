@@ -11,3 +11,11 @@ desktop.ini
 # Quartus 本地编译缓存
 **/Quartus/**/db/
 **/Quartus/**/incremental_db/
+
+# LabVIEW 本机状态与构建缓存
+*.aliases
+*.lvlps
+*.lvprojstate
+**/.lvbuild/
+**/.lvmcp-backup/
+**/*.UserState/
